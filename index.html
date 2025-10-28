@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ஸ்ரீ முருகனுடைய திருக்கல்யாணம்</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Lights / Diyas -->
+<div class="lights">
+  <div class="diya"></div>
+  <div class="diya"></div>
+  <div class="diya"></div>
+</div>
+
+<!-- Gold Banner -->
+<div class="gold-banner">
+  🌸 அருள்மிகு ஸ்ரீ முருகனுடைய திருக்கல்யாணம் – 2025 🌸
+</div>
+
+<!-- Hero Section -->
+<section class="hero-card">
+  <figure class="hero-card-inner">
+    <img src="./WhatsApp Image 2025-10-27 at 7.28.39 PM (1).jpeg" alt="ஸ்ரீ முருகன்" class="hero-img divine float">
+    <figcaption>
+      <h1>ஸ்ரீ முருகனுடைய திருக்கல்யாணம்</h1>
+      <p>மகா கந்த சஷ்டி விரதம் முடிந்து, சூரசம்ஹாரம் நிறைவடைந்த பின் திருக்கல்யாணம்</p>
+    </figcaption>
+    <div class="overlay"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle" style="top:40%; left:70%; animation-duration:4s;"></div>
+    <div class="sparkle" style="top:60%; left:30%; animation-duration:5s;"></div>
+  </figure>
+</section>
+
+<!-- About Section -->
+<section class="about">
+  <h2>திருக்கல்யாணத்தின் பெருமை</h2>
+  <p>மகா கந்த சஷ்டி விரதம் மற்றும் சூரசம்ஹாரம் முடிந்த பின், முருகப்பெருமான் தேவசேனை மற்றும் வல்லி தேவியரை திருமணம் புரிகிறார். இது பக்தர்களுக்கு ஆனந்தம், அமைதி, தெய்வீக செழிப்பு தரும்.</p>
+  <h3>சூரசம்ஹாரத்திற்குப் பிறகு முருகன் சென்ற இடம்: திருத்தணிகை</h3>
+  <p>சூரபத்மனை சம்ஹாரம் செய்த பிறகு கூட முருகப்பெருமானின் கோபம் அடங்கவில்லை. அதனால் அவர் சாந்தமடைய மலைப்பகுதியில் அமர்ந்தார் – அந்த மலைதான் “திருத்தணிகை!” என்றால் – முருகப்பெருமானின் சினம் குறைந்து சாந்தம் பெற்ற புனித் தலம். இங்குதான் முருகப்பெருமான் வள்ளி தெய்வானையை திருமணம் செய்து கொண்டார் என்பதும் குறிப்பிடத்தக்கது. அதனால் தான் – திருத்தணிகையில் கந்த சஷ்டி விழாவும், சூரசம்ஹார நிகழ்ச்சி நடத்தப்படாது. இப்படி ஜதி சஷ்டி நாளில் முருகனுக்கு புஷ்பாபிஷேகம், தீப ஆராதனைகள், அபிஷேகம் செய்து வழிபடுவழக்கமாக நடைபெறும். இது சாந்தி மற்றும் பாசத்தின் தலம் – திருத்தணிகை!</p>
+</section>
+
+<!-- Gallery Section -->
+<section class="gallery">
+  <h2>திருக்கல்யாண உணவுப் படையல்</h2>
+  <ol>
+    <li><img src="./lemon rice.jpg" alt="எலுமிச்சை சாதம்"><p>எலுமிச்சை சாதம்</p></li>
+    <li><img src="./curd.jpg" alt="தயிர் சாதம்"><p>தயிர் சாதம்</p></li>
+    <li><img src="./puliyotharai.jpg" alt="புளி சாதம்"><p>புளி சாதம்</p></li>
+    <li><img src="./tomotto rice.jpg" alt="தக்காளி சாதம்"><p>தக்காளி சாதம்</p></li>
+    <li><img src="./PAYASAM.jpg" alt="பாயசம்"><p>பாயசம்</p></li>
+    <li><img src="./thinai-maavu-laddu-foxtail-millet-laddu-.webp" alt="திணை லட்டு"><p>திணை லட்டு</p></li>
+  </ol>
+</section>
+
+
+
+
+
+<section class="button-container">
+  <a href="https://www.youtube.com/watch?v=YyAk8CNO7Wg" target="_blank" class="murugan-btn-glow">
+    🌸 முருகன் பாடல் கேட்க 🌸
+  </a>
+</section>
+
+
+<!-- Countdown -->
+<div class="countdown" id="countdown"></div>
+
+<!-- Footer -->
+<footer>
+  🌺 அருள்மிகு ஸ்ரீ முருகன் திருவருளால் அனைவரும் ஆனந்தமாய் வாழ்க 🌺
+
+  Designed by devima
+</footer>
+
+
+
+
+<!-- JavaScript -->
+<script>
+// 🌸 Flower Rain
+const flowerEmojis = ["🌸","🌼","💮","🌺","🌻","🌷"];
+for(let i=0; i<25; i++){
+  const flower = document.createElement('div');
+  flower.className = 'flower';
+  flower.textContent = flowerEmojis[Math.floor(Math.random() * flowerEmojis.length)];
+  flower.style.left = Math.random() * 100 + 'vw';
+  flower.style.fontSize = (20 + Math.random() * 20) + 'px';
+  flower.style.animationDuration = (5 + Math.random() * 5) + 's';
+  flower.style.animationDelay = Math.random() * 5 + 's';
+  document.body.appendChild(flower);
+}
+
+// Countdown Timer
+const targetDate = new Date("2025-10-28T00:00:00").getTime();
+const countdownEl = document.getElementById("countdown");
+
+const interval = setInterval(updateCountdown, 1000);
+
+function updateCountdown(){
+  const now = new Date().getTime();
+  const distance = targetDate - now;
+  if(distance < 0){
+    countdownEl.innerHTML = "🌸திருக்கல்யாணம் இன்று நடைபெற்றது!🌸";
+    clearInterval(interval);
+    return;
+  }
+  const days = Math.floor(distance/(1000*60*60*24));
+  const hours = Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+  const minutes = Math.floor((distance%(1000*60*60))/(1000*60));
+  const seconds = Math.floor((distance%(1000*60))/1000);
+  countdownEl.innerHTML = `திருக்கல்யாணம் தொடங்க இன்னும் ${days} நாட்கள், ${hours} மணி, ${minutes} நிமிடம், ${seconds} வினாடிகள்`;
+}
+
+
+function startCelebration(){
+      // தீபம் பெரிதாக ஜொலிக்க
+      document.querySelectorAll('.diya').forEach(d => d.classList.add('bright'));
+      // கூடுதல் புஷ்பங்கள்
+      for(let i=0; i<40; i++){
+        const flower = document.createElement('div');
+        flower.className = 'flower celebrate-flower';
+        flower.textContent = flowerEmojis[Math.floor(Math.random() * flowerEmojis.length)];
+        flower.style.left = Math.random() * 100 + 'vw';
+        flower.style.fontSize = (25 + Math.random() * 25) + 'px';
+        flower.style.animationDuration = (3 + Math.random() * 5) + 's';
+        flower.style.animationDelay = Math.random() * 3 + 's';
+        document.body.appendChild(flower);
+      }
+    }
+
+    updateCountdown();
+
+
+
+
+
+
+
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
